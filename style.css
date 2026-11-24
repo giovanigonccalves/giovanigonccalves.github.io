@@ -1,0 +1,83 @@
+:root {
+  --fundo: #ebe5d4;
+  --papel: #f4efe1;
+  --tinta: #26272b;
+  --suave: #5d5b54;
+  --linha: #a9a496;
+  --fonte: "Times New Roman", Times, serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; color-scheme: light; }
+body {
+  margin: 0;
+  padding: 1.5rem;
+  background: var(--fundo);
+  color: var(--tinta);
+  font: 1.2rem/1.65 var(--fonte);
+}
+main {
+  min-height: calc(100vh - 3rem);
+  padding: 3rem 3.5rem 4rem;
+  background: var(--papel);
+  border: 1px solid var(--linha);
+}
+h1, h2, h3 { font-family: var(--fonte); font-weight: 700; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+h2 { font-size: 1.6rem; margin-bottom: .8rem; }
+.curso { font-style: italic; font-size: 1.3rem; color: var(--suave); margin: .8rem 0 0; }
+p { margin: 0 0 1rem; max-width: 60ch; }
+ul.interesses { list-style: none; padding: 0; margin: 0; }
+ul.interesses li { padding-left: 1.6rem; text-indent: -1.6rem; margin-bottom: .2rem; }
+ul.interesses li::before { content: "— "; color: var(--suave); }
+a { color: var(--tinta); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
+.link-livros { display: block; max-width: 34rem; border: 1px solid var(--linha); padding: 1.1rem 1.4rem; font-style: italic; text-decoration: none; }
+.link-livros:hover, .link-livros:focus-visible { background: var(--fundo); }
+.projeto { padding: 1rem 0; border-top: 1px solid var(--linha); max-width: 46rem; }
+.projeto:last-child { border-bottom: 1px solid var(--linha); }
+.projeto h3 { font-size: 1.2rem; margin: 0 0 .2rem; }
+.projeto p { margin: 0; color: var(--suave); }
+.voltar { display: inline-block; margin-bottom: 2rem; font-style: italic; }
+
+/* página inicial: uma coluna só, alinhada à esquerda */
+.inicio header { margin-bottom: 2.5rem; }
+.inicio section { margin: 0 0 3rem; max-width: 46rem; }
+.inicio footer { margin-top: 4rem; max-width: 46rem; }
+#livros .link-livros { margin-top: 1.8rem; }
+
+/* poema */
+.poema { margin: .4rem 0 0; padding: 0; }
+.poema p { margin: 0 0 .5rem; font-style: italic; color: var(--suave); font-size: 1.1rem; line-height: 1.6; }
+.poema cite { font-size: 1rem; color: var(--suave); }
+
+/* lendo agora */
+.lendo { }
+
+.lendo ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem 2rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.lendo li { line-height: 1.3; }
+.lendo .titulo { display: block; font-weight: 700; color: var(--tinta); font-size: 1.05rem; }
+.lendo .autor { display: block; font-style: italic; color: var(--suave); font-size: .95rem; margin-top: .15rem; }
+
+/* página de livros */
+.livros {
+  list-style: none; padding: 0; margin: 2.5rem 0 0;
+  display: grid; gap: 2.5rem 2rem;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+}
+.livros figure { margin: 0; }
+.livros img, .livros .sem-imagem {
+  width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block;
+  border: 1px solid var(--linha); background: var(--fundo);
+}
+.livros .sem-imagem { display: grid; place-items: center; color: var(--suave); font-size: .95rem; font-style: italic; text-align: center; padding: .5rem; }
+.livros figcaption { margin-top: .7rem; font-size: 1.05rem; line-height: 1.35; }
+.livros .titulo { font-weight: 700; display: block; }
+.livros .autor { color: var(--suave); font-style: italic; }
+
+@media (max-width: 800px) {
+  main { padding: 2rem 1.4rem 3rem; }
+}
+
+.grupo { margin: 2rem 0 .6rem; font-style: italic; color: var(--suave); font-size: 1.1rem; }
+.grupo:first-of-type { margin-top: 1.2rem; }

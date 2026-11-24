@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introdução à Medida de Jordan - Giovani Gonçalves</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .ficha { display: grid; grid-template-columns: 10rem 1fr; gap: .35rem 1.5rem; margin: 2rem 0 0; padding: 1.1rem 0; border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); max-width: 46rem; }
+    .ficha dt { font-style: italic; color: var(--suave); }
+    .ficha dd { margin: 0; }
+    .ic section { margin: 2.8rem 0 0; max-width: 46rem; }
+    .ic ul.resultados { margin: 0; padding-left: 1.3rem; }
+    .ic ul.resultados li { margin-bottom: .6rem; }
+    .ic ul.referencias { list-style: none; margin: 0; padding: 0; }
+    .ic ul.referencias li { margin-bottom: .8rem; line-height: 1.3; }
+    .ic .titulo { display: block; font-weight: 700; }
+    .ic .autor { font-style: italic; color: var(--suave); }
+    @media (max-width: 800px) { .ficha { display: block; } .ficha dd { margin-bottom: .6rem; } }
+
+    .bibliografia { list-style: none; margin: 0; padding: 0; counter-reset: ref; }
+    .bibliografia li { counter-increment: ref; padding-left: 2.6rem; text-indent: -2.6rem; margin-bottom: .8rem; line-height: 1.4; }
+    .bibliografia li::before { content: "[" counter(ref) "]"; display: inline-block; width: 2.6rem; text-indent: 0; color: var(--suave); }
+  </style>
+</head>
+<body>
+  <main class="ic">
+    <a class="voltar" href="index.html">Voltar para a página inicial</a>
+
+    <h1>Introdução à Medida de Jordan via definição rigorosa do conceito de área</h1>
+    <p class="curso">Projeto de iniciação científica</p>
+
+    <dl class="ficha">
+      <dt>Situação</dt>      <dd>Concluído</dd>
+      <dt>Período</dt>       <dd>Novembro de 2025 a outubro de 2026</dd>
+      <dt>Instituição</dt>   <dd>UFRRJ, Departamento de Matemática</dd>
+      <dt>Apresentação</dt>  <dd>XIII RAIC/RAIDTec, 14 a 18 de setembro de 2026, UFRRJ</dd>
+    </dl>
+
+    <section>
+      <h2>Resumo</h2>
+      <p>
+        O que significa, de forma rigorosa, dizer que uma região do plano tem área? A Geometria Euclidiana constrói o conceito de área a partir de regiões triangulares e poligonais, mas a teoria deixa lacunas quando se trata de regiões curvas. O Cálculo Integral, com a integral de Riemann, resolve boa parte do problema, porém sua definição de área não contempla a invariância por movimentos rígidos. Este projeto percorre essa sequência de teorias, da Geometria ao Cálculo, passando pela formulação axiomática de Apostol, e chega à construção da Medida de Jordan, que fornece uma função área concreta com todas as propriedades desejadas.
+      </p>
+    </section>
+
+    <section>
+      <h2>Pergunta central</h2>
+      <p>
+        Em quais situações cada teoria de área é insuficiente? Que soluções permitem fechar essas lacunas e quais novas lacunas surgem a cada passo na construção de um conceito rigoroso de medida?
+      </p>
+    </section>
+
+    <section>
+      <h2>Metodologia</h2>
+      <p>
+        Por se tratar de pesquisa em matemática pura, a metodologia foi de estudo dirigido, baseada em pesquisa bibliográfica e leitura orientada de textos, sem etapa experimental ou coleta de dados. O trabalho foi organizado em seis etapas entre novembro de 2025 e outubro de 2026: definição axiomática de área de regiões poligonais; área por meio de integrais; definição axiomática de área no contexto do Cálculo; construção da função área por meio da medida de Jordan; redação do texto expositivo em LaTeX; e preparação e apresentação do trabalho em evento científico.
+      </p>
+    </section>
+
+    <section>
+      <h2>O que foi feito</h2>
+      <ul class="resultados">
+        <li>Construção do conceito de área de regiões poligonais na Geometria Euclidiana, a partir de quatro axiomas</li>
+        <li>Demonstração da área do círculo pelo método de exaustão, com polígonos inscritos e passagem ao limite</li>
+        <li>Construção de área pela integral de Riemann, como limite das somas de Riemann, e análise de sua limitação quanto à invariância por movimentos rígidos</li>
+        <li>Formulação axiomática de Apostol com funções escada, culminando no teorema da área sob o gráfico, em que a integral deixa de ser uma definição e passa a ser um teorema</li>
+        <li>Construção da Medida de Jordan no plano, com medida interna e externa, e da função área com as propriedades postuladas</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conclusões</h2>
+      <p>
+        Cada formulação resolve uma limitação da anterior: os axiomas de Euclides tratam as regiões poligonais, mas não o círculo; o processo de limite trata o círculo, mas não curvas mais gerais; a integral de Riemann trata regiões sob gráficos, mas não contempla a invariância por movimento rígido; e a definição axiomática garante essa invariância, mas não estabelece a existência da função área. A medida de Jordan fecha essa última lacuna, pois constrói a função área a partir da área das regiões poligonais, fundamentada nos axiomas elementares, e a estende a uma classe ampla de conjuntos sem supor de antemão que a função área existe. Como perspectiva de trabalho futuro, propõe-se demonstrar que a medida de Jordan satisfaz os axiomas da definição axiomática e estudar a existência de conjuntos não mensuráveis.
+      </p>
+    </section>
+
+    <section>
+      <h2>Materiais</h2>
+      <div class="projeto">
+        <h3><a href="notas/relatorio-medida-jordan.pdf" target="_blank" rel="noopener">Relatório final</a></h3>
+        <p>PDF com o texto completo do projeto.</p>
+      </div>
+      <div class="projeto">
+        <h3><a href="notas/apresentacao-medida-jordan.pdf" target="_blank" rel="noopener">Pôster</a></h3>
+        <p>Pôster "Introdução à Medida de Jordan via definição rigorosa do conceito de área", apresentado na XIII RAIC/RAIDTec, em setembro de 2026.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Referências</h2>
+      <ol class="bibliografia">
+        <li>APOSTOL, T. M. <strong>Cálculo, volume 1: Cálculo com funções de uma variável, com uma introdução à álgebra linear</strong>. Barcelona: Editora Reverté, 1988.</li>
+        <li>BARBOSA, J. L. M. <strong>Geometria Euclidiana Plana</strong>. 11. ed. Rio de Janeiro: SBM, 2012.</li>
+        <li>GUIDORIZZI, H. L. <strong>Um Curso de Cálculo, volume 1</strong>. 5. ed. Rio de Janeiro: LTC, 2001.</li>
+        <li>MOISE, E. E. <strong>Elementary Geometry from an Advanced Standpoint</strong>. 3. ed. Reading: Addison-Wesley, 1990.</li>
+        <li>STEWART, J. <strong>Cálculo, Volume I</strong>. 7. ed. São Paulo: Cengage Learning, 2013.</li>
+      </ol>
+    </section>
+
+  </main>
+</body>
+</html>
